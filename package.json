@@ -1,0 +1,19 @@
+{
+  "name": "proresto",
+  "version": "1.0.0",
+  "description": "Proresto : application de gestion de restaurant (caisse, ingrédients, bilan) avec synchronisation par Cloudflare Pages.",
+  "private": true,
+  "type": "module",
+  "license": "UNLICENSED",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "wrangler pages dev . --kv PROREST",
+    "test": "node --test",
+    "deploy": "wrangler pages deploy . --project-name proresto"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

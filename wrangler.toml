@@ -1,0 +1,17 @@
+# Configuration Cloudflare Pages pour Proresto.
+#
+# Ne mettez JAMAIS le mot de passe admin ici : ce fichier est public.
+# ADMIN_PASSWORD est un secret, défini ainsi (une seule fois) :
+#   npx wrangler pages secret put ADMIN_PASSWORD --project-name proresto
+# ou dans le tableau de bord : Pages > proresto > Settings > Environment variables (type Secret).
+
+name = "proresto"
+pages_build_output_dir = "."
+compatibility_date = "2026-01-01"
+
+# Stockage KV. proresto
+# (Workers & Pages > KV). Pour le déploiement, la liaison se configure aussi dans
+# Pages > proresto > Settings > Functions > KV namespace bindings (variable PROREST).
+[[kv_namespaces]]
+binding = "PROREST"
+id = "REMPLACER_PAR_ID_DU_NAMESPACE_KV"

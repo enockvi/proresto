@@ -1,0 +1,26 @@
+# Dépendances
+node_modules/
+
+# Fichiers générés par Wrangler et Cloudflare
+.wrangler/
+.dev.vars
+
+# Secrets : ne jamais les versionner
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Sorties de build et rapports
+dist/
+coverage/
+*.log
+npm-debug.log*
+
+# Éditeurs et systèmes
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
